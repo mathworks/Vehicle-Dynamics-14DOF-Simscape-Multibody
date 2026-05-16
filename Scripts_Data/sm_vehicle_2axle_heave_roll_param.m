@@ -1,5 +1,5 @@
 % Parameters for example sm_vehicle_2axle_heave_roll.slx
-% Copyright 2021-2025 The MathWorks, Inc.
+% Copyright 2021-2026 The MathWorks, Inc.
 
 % Vehicle body parameters
 % Vehicle reference point is point directly between 

@@ -1,4 +1,4 @@
-%% Copyright 2021-2025 The MathWorks, Inc.
+%% Copyright 2021-2026 The MathWorks, Inc.
 % Add shutdown commands here
 
 if(exist('MFSwifttbx_folders','var'))

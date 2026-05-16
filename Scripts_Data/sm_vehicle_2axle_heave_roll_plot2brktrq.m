@@ -4,7 +4,7 @@ function sm_vehicle_2axle_heave_roll_plot2brktrq(simlogRes,logsoutRes)
 %
 % Plot of torque applied by braking system.
 %
-% Copyright 2016-2025 The MathWorks, Inc.
+% Copyright 2016-2026 The MathWorks, Inc.
 
 % Reuse figure if it exists, else create new figure
 figString = ['h1_' mfilename];
